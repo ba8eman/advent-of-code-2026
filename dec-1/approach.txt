@@ -1,0 +1,2 @@
+Approach used was pretty straightforward , take all input -> put it in a map -> find top 3 /find bottom 3 with a sort .
+
