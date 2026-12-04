@@ -1,0 +1,9 @@
+For part 1 
+
+
+keep a pointer in the pattern roygbv and count until corresponding waypoint is found
+
+for part 2 
+
+sort the list in rvbgyo order with count sort and apply same part 1 algo. This way after every group we try going for the next furthest group
+
